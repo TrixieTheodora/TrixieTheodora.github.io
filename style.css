@@ -1,0 +1,200 @@
+/* 
+  Global Resets & Base Variables
+*/
+:root {
+    --primary-color: #5987C5;
+    --primary-hover: #4870A3;
+    --text-dark: #222222;
+    --text-muted: #6c757d;
+    --bg-white: #F3E3D0;
+    --bg-light: #D2C4B4;
+    --card-white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px; /* Adjusts for fixed navbar */
+}
+
+body {
+    color: var(--text-dark);
+    background-color: var(--bg-white);
+}
+
+h1, h2, h3, h4, h5, h6, .brand-text {
+    font-family: 'Abril Fatface', serif;
+    color: #654520;
+}
+
+/* 
+  Navigation
+*/
+.nav-shadow {
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    background-color: var(--bg-white) !important;
+}
+
+.nav-hover {
+    transition: all 0.3s ease;
+    position: relative;
+    color: #654520 !important;
+}
+
+.nav-hover:hover {
+    color: var(--primary-color) !important;
+    background-color: rgba(191, 110, 151, 0.05);
+}
+
+/* 
+  Buttons & Call to Actions
+*/
+.btn-primary {
+    background-color: var(--primary-color) !important;
+    color: #fff !important;
+    border: none;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover) !important;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(191, 110, 151, 0.3) !important;
+}
+
+.btn-primary:active {
+    transform: translateY(0px);
+}
+
+/* 
+  Hero Section Overrides
+*/
+.hero-bg {
+    background: radial-gradient(circle at 80% 20%, rgba(191, 110, 151, 0.05) 0%, transparent 40%),
+                radial-gradient(circle at 20% 80%, rgba(191, 110, 151, 0.03) 0%, transparent 40%);
+}
+
+.profile-img {
+    max-width: 100%;
+    height: auto;
+    filter: drop-shadow(0px 25px 45px rgba(0,0,0,0.1));
+    animation: floatProfile 6s ease-in-out infinite;
+    position: relative;
+    z-index: 2;
+}
+
+@keyframes floatProfile {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+/* 
+  About Me Section
+*/
+.photo-about-container {
+    perspective: 1000px;
+}
+
+.photo-about-me {
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.photo-about-me:hover {
+    transform: scale(1.03) rotate(-1deg);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.15) !important;
+}
+
+/*
+  Skill Bars inside About Me
+*/
+.custom-progress {
+    overflow: hidden;
+    background-color: #f0f0f0;
+}
+.progress-bar {
+    transition: width 1.5s ease-in-out;
+}
+
+/* 
+  Projects Section - Components written in JS
+*/
+.project-card {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    background-color: var(--bg-white);
+    border: 1px solid rgba(0,0,0,0.05) !important;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08) !important;
+    border-color: rgba(191, 110, 151, 0.2) !important;
+}
+
+.project-custom-img {
+    width: 100%;
+    height: auto;
+    max-height: 350px;
+    object-fit: contain;
+    background-color: #F8F9FA;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.role-badge {
+    padding: 6px 16px;
+    font-size: 13px;
+    color: #333;
+    font-family: 'Lato', sans-serif;
+    letter-spacing: 0.5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.btn-custom-hover {
+    padding: 12px 0;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/*
+  Footer & Contact
+*/
+.contact-link {
+    transition: all 0.3s ease;
+}
+
+.contact-link:hover {
+    color: var(--primary-color) !important;
+    transform: translateX(5px);
+}
+
+.icon-box {
+    transition: all 0.3s ease;
+}
+
+.contact-link:hover .icon-box {
+    box-shadow: 0 5px 15px rgba(191, 110, 151, 0.2) !important;
+    border-color: var(--primary-color) !important;
+}
+
+/* 
+  Footer Overrides for new theme
+*/
+#contact-me h2 {
+    color: #F3E3D0 !important;
+}
+
+#contact-me .contact-link, #contact-me p {
+    color: #F3E3D0 !important;
+}
+
+#contact-me .icon-box {
+    background-color: #F3E3D0 !important;
+    border-color: #F3E3D0 !important;
+}
